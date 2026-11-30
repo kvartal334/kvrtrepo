@@ -26,7 +26,19 @@ jobs:
           mkdir -p debs
           dpkg-scanpackages --multiversion debs /dev/null > Packages
           gzip -n -kf Packages
+          rm -f Release
           apt-ftparchive release . > Release
+          {
+            echo "Origin: kvartal334"
+            echo "Label: kvrtrepo"
+            echo "Suite: stable"
+            echo "Codename: ios"
+            echo "Architectures: iphoneos-arm64 iphoneos-arm64e"
+            echo "Components: main"
+            echo "Description: Sileo tweak repository"
+          } > Release.tmp
+          cat Release >> Release.tmp
+          mv Release.tmp Release
 
       - name: Commit indexes
         run: |
