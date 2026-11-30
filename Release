@@ -1,17 +1,24 @@
-Date: Mon, 30 Nov 2026 09:04:58 +0000
+Origin: kvartal334
+Label: kvrtrepo
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: Sileo tweak repository
+Date: Mon, 30 Nov 2026 09:13:08 +0000
 MD5Sum:
  a23c32de0279bd22e43fb1ba142ec0bc              683 Packages
  06c9b2443a008e9fb2debd0215cea814              503 Packages.gz
- ef89a5963efd5de3598b18ba1fd75e06               38 Release
+ 0e6c13997ef9754f874f870aec80edb6               38 Release
 SHA1:
  7b2bfe65235e0decb30307adb09c9ae69b23fc21              683 Packages
  e19a0d97d31ed77631ef0322adee4cee6fb5e3de              503 Packages.gz
- 145093fc745f14ec3709b97843a0e16d53e67a5b               38 Release
+ 1740d90ea4daac67b6106d911dd77d02e3e6e929               38 Release
 SHA256:
  b26a8e0998afae2f3d365972b338bc767576d86c1deea30b08f9326b5942cc1a              683 Packages
  a122ece167bd521c196c93e4e27bc7dffe6d8c8ae19eff019c1a58f89418769f              503 Packages.gz
- dc7db85ff7c5a3cb388f53b98ef3f79442b715695f967cd6413d1ae7730274f7               38 Release
+ e388f0cf3e25fd276f5509dc11088066b83a78c0695f47cc3d73b3552601d9a0               38 Release
 SHA512:
  f58031aa0312fc03954979f05aad18342eaf862389fbfa2f1fd8dcb64333fea7858d08252d33e58d1d7655b71fc4b1ba80804f836afeb91a5eddd658fedc9a75              683 Packages
  aafa9598000c2ae0bc3be0c434911e4f1ce757673c2a17b7ee1eefe703bfce4a676b229051ce6cac2a72589895c0a94184108a0563273706a08c90369f25c034              503 Packages.gz
- 475da60383e38e4fd3661495f16577dd9040ec92f3aa8ea30b7bf78c947b44c5b885dd2da11219ae361e92040e96a27fa649433e54681f311c45cdf5c9d71752               38 Release
+ d2c434dace0fede7acb6eab0c5d557035a71bf0d8d58414d5d546ff713d8d66251818257b0e7afdc5ca861888afb36e602dac465dd0f63a3a1cc5de0a3ff7ae5               38 Release
