@@ -1,0 +1,16 @@
+Package: com.squarecc.tweak
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: SquareCC
+Installed-Size: 196
+Depends: mobilesubstrate, preferenceloader, firmware (>= 18.0), firmware (<< 19.0)
+Filename: debs/SquareCC_1.2.0_iphoneos-arm64e.deb
+Size: 18976
+MD5sum: 6402252ca128635cbe1af3cee3c4f229
+SHA1: df803b034fa2b1ac72dcc5d537a76326c8824486
+SHA256: a9be092824d022a6a3e48931310263b55a21f31e6bca448e444d867c3ebaef37
+Section: Tweaks
+Description: Пункт управления iOS 18 в стиле iOS 17: настраиваемое скругление, экспериментальные функции и лог для диагностики.
+Author: SquareCC
+Name: SquareCC
+
